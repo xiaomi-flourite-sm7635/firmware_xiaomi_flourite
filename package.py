@@ -12,6 +12,7 @@ import zipfile
 PART_BYTES = 1900 * 1024 * 1024
 INCREMENTALS = {
     'OS3.0.306.0.WPRMIXM': '16OS3.1.260912.004820804.QCPEGL.S',
+    'OS3.0.308.0.WPRMIXM': '16OS3.1.261104.202358951.QCPEGL.S',
     'OS3.0.318.0.WPRCNXM': '16OS3.1.260921.212522566.QCPECN.S',
 }
 
@@ -21,14 +22,20 @@ def digest(path):
         return hashlib.file_digest(stream, 'sha256').hexdigest()
 
 
+def validate_metadata(properties, expected):
+    if (properties.get('post-build-incremental') != INCREMENTALS[expected]
+            or properties.get('pre-device') != 'flourite'
+            or properties.get('ota-type') != 'AB'
+            or properties.get('post-sdk-level') != '36'
+            or 'pre-build' in properties or 'pre-build-incremental' in properties):
+        raise ValueError(f'Expected pinned full flourite OTA: {expected}')
+
+
 def package(ota, label, expected, extractor, output):
     with zipfile.ZipFile(ota) as archive:
         metadata = archive.read('META-INF/com/android/metadata').decode()
         properties = dict(line.split('=', 1) for line in metadata.splitlines() if '=' in line)
-        if (properties.get('post-build-incremental') != INCREMENTALS[expected]
-                or properties.get('pre-device') != 'flourite'
-                or properties.get('ota-type') != 'AB'):
-            raise ValueError(f'Unexpected stock version: {ota.name}')
+        validate_metadata(properties, expected)
         payload = archive.getinfo('payload.bin')
         if payload.compress_type != zipfile.ZIP_STORED:
             raise ValueError('Expected uncompressed payload.bin inside the full OTA')
@@ -88,6 +95,8 @@ def package(ota, label, expected, extractor, output):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--global-ota', required=True, type=Path)
+    parser.add_argument('--global-release', default='OS3.0.308.0.WPRMIXM',
+                        choices=('OS3.0.306.0.WPRMIXM', 'OS3.0.308.0.WPRMIXM'))
     parser.add_argument('--china-ota', required=True, type=Path)
     parser.add_argument('--extractor', required=True, type=Path)
     parser.add_argument('--output', required=True, type=Path)
@@ -95,7 +104,8 @@ def main():
     output = args.output.resolve()
     output.mkdir(parents=True, exist_ok=False)
     sources = {}
-    for label, ota, release in [('global-306', args.global_ota, 'OS3.0.306.0.WPRMIXM'),
+    global_label = 'global-' + args.global_release.split('.')[2]
+    for label, ota, release in [(global_label, args.global_ota, args.global_release),
                                  ('china-318', args.china_ota, 'OS3.0.318.0.WPRCNXM')]:
         sources[label] = package(ota.resolve(), label, release, args.extractor.resolve(), output)
         (output / 'sources.json').write_text(json.dumps(sources, indent=2) + '\n')

@@ -6,13 +6,14 @@ not separate custom ROM builds and not flashable update packages.
 
 | Source | Role |
 | --- | --- |
-| OS3.0.306.0.WPRMIXM | Global base, shared HALs and firmware |
+| OS3.0.308.0.WPRMIXM | Global base, shared HALs and firmware; November2026 security patch |
 | OS3.0.318.0.WPRCNXM | Chinese radio firmware, camera descriptors/tuning and TMS NFC/eSE |
 
-Release assets contain every partition present in the corresponding original
+Generated release assets contain every partition present in the corresponding original
 full OTA payload, split into numbered archives below GitHub's per-file limit.
 `sources.json` records the original ZIP and partition hashes. No userdata,
 device-specific calibration dumps, tester logs or development tools are added.
+Preparing these files locally does not publish a release.
 
 ## Extract
 
@@ -22,7 +23,7 @@ Verify **all** parts before extraction, then reconstruct each archive:
 ```sh
 sha256sum -c SHA256SUMS
 mkdir global china
-cat global-306-raw.tar.zst.part* | zstd -d | tar -xf - -C global
+cat global-308-raw.tar.zst.part* | zstd -d | tar -xf - -C global
 cat china-318-raw.tar.zst.part* | zstd -d | tar -xf - -C china
 ```
 
@@ -60,3 +61,8 @@ required.
 python3 package.py --global-ota /path/to/global.zip --china-ota /path/to/china.zip \
     --extractor /path/to/ota_extractor --output artifacts
 ```
+
+The default Global input is308. To reproduce an older306 release explicitly,
+pass `--global-release OS3.0.306.0.WPRMIXM` and a fresh output directory.
+CN318 is unchanged; the duplicate supplied ZIP has the same SHA-256 as the
+previous input. Retain older archives for rollback; do not mix Global versions.
