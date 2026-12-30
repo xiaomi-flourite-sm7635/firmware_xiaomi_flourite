@@ -1,349 +1,361 @@
 {
-  "global-308": {
-    "release": "OS3.0.308.0.WPRMIXM",
-    "incremental": "16OS3.1.261104.202358951.QCPEGL.S",
-    "ota": "flourite_global-ota_full-OS3.0.308.0.WPRMIXM-user-16.0-41559f4835.zip",
-    "ota_sha256": "ad959400811871c6e174c7c3492136729b92b9a2f80118cddfeaa30f074ec93e",
+  "global-4.0.1.0": {
+    "release": "OS4.0.1.0.XPRMIXM",
+    "incremental": "17OS4.0.261214.205029946.QCPEGL.S",
+    "ota": "flourite_global-ota_full-OS4.0.1.0.XPRMIXM-user-17.0-3160c1d376.zip",
+    "ota_sha256": "4f883dac50e5d279ec8bae1f9b90a03300d329c6bcd1312a2696f8ffb35a53c6",
     "partitions": {
       "abl.img": {
         "size": 307200,
-        "sha256": "e593ba3d710c337e7e88f35797628754cc5934100801d3557415fd87fd470b79"
+        "sha256": "b2d8de39cb7565ea54a63ea937a8811806e79177be95055a712f973a2a9be0f3"
       },
       "aop.img": {
         "size": 315392,
-        "sha256": "b908df6d2a891a859c54b935a4ec4f9f2e822b74af8eab06e421c51aad98a3ea"
+        "sha256": "6a82aa3b4ecb984c34610c8e1fd87bf958b3e37f102e6cb95ca73a6dee32b3a5"
       },
       "aop_config.img": {
         "size": 20480,
-        "sha256": "1533720ce27cff82acd2d1646760d3dd05be5fb4f55e38eeb519fd52d6e32b21"
+        "sha256": "8b1acb3e7579bb098c2a1b50c6aaa52e422282ebaddca539335df79c5fbeb621"
       },
       "bluetooth.img": {
         "size": 749568,
-        "sha256": "1797a8d6f9e7ce0c867bbd525b9c5aaea4a4e8427cf41d5e6427f85abce3ab98"
+        "sha256": "920ec72cd94595002952684213861c6c744f0a6e6fa4fc0abeea1c56ad342ceb"
       },
       "boot.img": {
         "size": 100663296,
-        "sha256": "b20fb818bc245c72b8d44f6b993756a8ccb62a943598a121bb35b7f999718879"
+        "sha256": "4648534f9c5958168d374ce23c685660ae3859bde45c594f8fb04480b3292748"
       },
       "countrycode.img": {
         "size": 1048576,
-        "sha256": "598bce0c45eb174fbedb860000949a66a25a03abc3fb0bf69777067fc9aff7e1"
+        "sha256": "998e2aa4473da6c8bf186e00ee8fb1bbe5ace80dc0faba337b975493945e2a8d"
       },
       "cpucp.img": {
         "size": 204800,
-        "sha256": "7d5336e889cbe209d59c3e050bd1452b769716d441f71e711e9e6e69fa90a5e8"
+        "sha256": "c0aa12afcd5fd7b3a0bf2dc8a81c52ec270035fa98da863fd529fdb0af843c71"
       },
       "cpucp_dtb.img": {
         "size": 12288,
-        "sha256": "50a8a28ce59bf559fc309eebc5497f1bf29691609085c2407f07bc39347aed3f"
+        "sha256": "20c2d32a71dcc4a705296058e3208b9ddd8ae2f4aa1cd93eb98e56c3cb225f8c"
       },
       "devcfg.img": {
         "size": 49152,
-        "sha256": "47ef4bc3b8daad76fa095fd1fe1659c2a2cd69f3872673f35458ea8180f3990d"
+        "sha256": "19e76f508feb0e23b4c4e13e574b313297ebd2a7794ad687d1ef0b6d2354f32b"
       },
       "dsp.img": {
         "size": 67108864,
-        "sha256": "b5bd767138cddd2e58f0730e85037cff48d443a8b010d032860d425fb370c4eb"
+        "sha256": "111bb2c0feab2606f42be91d49224b98e2e25333c4d5baea9ed69271282d5288"
       },
       "dtbo.img": {
         "size": 20971520,
-        "sha256": "e988a9b8d4b0458a2bb87af848cc13f905bfa555a21e6895777e3ab21bf78fbb"
+        "sha256": "8d844db7a34ae213036bcd6ee7014cc3d98a219c61454e2faace9be07d74857f"
       },
       "featenabler.img": {
         "size": 106496,
-        "sha256": "86e45c4542d9587b003d7afaced4b2037ed9157c23abfc547fbca003961ee683"
+        "sha256": "77ff280369fe889d99ab81770582e140565c4de1bbe27aacb4d61fa2b7ce3d9d"
       },
       "hyp.img": {
         "size": 1486848,
-        "sha256": "c240823fc542c521d48c38bf800dcdc0802214665acb3278d6db46764f754caf"
+        "sha256": "98c86415eeb47a4aa0b0655c94eab398fd48d1aa8990f00e3f3d94536fff8e0c"
       },
       "imagefv.img": {
         "size": 6299648,
-        "sha256": "40639d4c314802ef64f6b62f5120e04ea3dfc17de23b2fc656c50eee3e869826"
+        "sha256": "efefbea3306602121a3a379d637c57b6bba2e9017f04fa01a70103434576d900"
       },
       "init_boot.img": {
         "size": 8388608,
-        "sha256": "00b1ad25efef195298d9d46530092bdc2771bdf16f7f57c1546facbd06d2c97f"
+        "sha256": "26321e3e6bc2de7cd456f815f73962d29b12f2327a59dbfa096255156bb02f49"
       },
       "keymaster.img": {
-        "size": 442368,
-        "sha256": "40a8e9e7307bdfa302df7df0c6fa2b1bf81d9a834bb7796040f317d434bb9155"
+        "size": 446464,
+        "sha256": "03e5e1fb6c6c26fca0170c5cf7c31e360135906a5d506a35294ef5ac13131943"
       },
       "mi_ext.img": {
-        "size": 1007611904,
-        "sha256": "5d1195cd59442d42e3eed0ed0ad57380bdaa0ae79d4de65afeaf94a5c12d22a8"
+        "size": 1174556672,
+        "sha256": "e5c853b76631d7e55ae44d08ac706083e4562135e3ec6d752b43a286bcf21617"
+      },
+      "mi_product.img": {
+        "size": 348160,
+        "sha256": "81ad2e5beb91bd7e866220d23553a3630c93f927a3ee2252e6cbd8409278228d"
       },
       "modem.img": {
-        "size": 252604416,
-        "sha256": "91a20a1fd441955b6f135953e430d32d38919a100ea940dc8fda0761ba0a3a0b"
+        "size": 253734912,
+        "sha256": "39995594d4f08169550733b83399d0eef0d600e27d62e2fb3de6d4236b449639"
       },
       "odm.img": {
-        "size": 1816403968,
-        "sha256": "264342c6b49b35f0b3e58b6c61033ed7e5ee15d84721a96a5f6c0f46e870f471"
+        "size": 1816584192,
+        "sha256": "5ec720a983ee97517ff4ce34cf264ddc94aa69c4756eef238a5c343220b030ec"
       },
       "product.img": {
-        "size": 3650691072,
-        "sha256": "df1ab3bc0fad9fd2f2e09a29be91897476a1b2e4da2664457c1daae259bb9786"
+        "size": 3964280832,
+        "sha256": "5e2e114210c454a84a6e11605c35e2bcce08be414f6ecac8dd3656883f9fa8e7"
       },
       "qupfw.img": {
         "size": 61440,
-        "sha256": "53c58be26a5cd205b4cc7522809cedc187f121aec70a8e65d0c6a41c93ee7b96"
+        "sha256": "2c60eba6e75a695dac3c0eb0b42b7de24bdc36fab7d52eee5b0a98a555b0f2ec"
       },
       "recovery.img": {
         "size": 104857600,
-        "sha256": "ba96ef4247e46ec04e9e1c89a47c153196163815c4cee6ea80f5f6efc979f318"
+        "sha256": "594321adad3bd348fe472493fa8729d9d20fc6e9a0a4b2a0bfe617fc33c0930f"
       },
       "shrm.img": {
         "size": 53248,
-        "sha256": "bd04f6393cf0ff6beb0e859aa35b09e0c3185cb1a780c7ff088b6218e6a30ca5"
+        "sha256": "b97de8dd92a7434653e31c91e15e679a02ce50e9d69786511025f993e7ee73a9"
       },
       "system.img": {
-        "size": 717000704,
-        "sha256": "77268f75ff4abf5e83a2f87d3ee3e38b005b326725d57446b8ffc2e3e7af7f90"
+        "size": 752001024,
+        "sha256": "ead6f17cf4f01d7c718c4b9554a5c7abc4af11441c5db31d5618ee76a0b1639e"
       },
       "system_dlkm.img": {
-        "size": 14966784,
-        "sha256": "e93346858914396389ac340579bd2f89103fbc069178f39143c25566e61c0e4f"
+        "size": 14958592,
+        "sha256": "73dbb9c7ca909b6068662d266262770faab44addabcda3f2fe88462b5f1be18d"
       },
       "system_ext.img": {
-        "size": 634286080,
-        "sha256": "607f84ab4e3f7d1afbb876d2ba4f9e30be54c837d8bad021bdb9a42105ad5338"
+        "size": 733192192,
+        "sha256": "50f4784f717420188c837963790f4852bcd3d1a345772f3460a61fe6b5de13bc"
       },
       "tz.img": {
-        "size": 3985408,
-        "sha256": "2c9ede18f870c23e848f70b335153f4b19d57ddbd574fcd5978b2bb95a287457"
+        "size": 3989504,
+        "sha256": "eaf442a666dfda0c80d1f01d4f39a68422e48e86d701eab401ebfdeda44394af"
       },
       "uefi.img": {
         "size": 2904064,
-        "sha256": "10b3febff7d10dadc1d7374adbb73ca5bcc243265d32a684d45a2548ba62b75e"
+        "sha256": "60ceed0f7f7181e2ccb8ee94319ba1d08683d21f469ccba9637a3291b4028516"
       },
       "uefisecapp.img": {
         "size": 200704,
-        "sha256": "e63a21b6e7fdff26592aa1b4e74c4daab2e4804d7c3d3a5369c1841592d543e8"
+        "sha256": "329aabdc254d68b790ab95c9aec05f3152ff815126b6eb26c972b0fe9327d096"
       },
       "vbmeta.img": {
         "size": 12288,
-        "sha256": "8d5af5f095eea82a9f90fe3e3795e613c317fb0e8371e52e6934af5dee7dda6a"
+        "sha256": "8e9854e5e6475383f2da8299054f773162f51cbf1a4de085cc08dbefe7d45de2"
       },
       "vbmeta_system.img": {
         "size": 4096,
-        "sha256": "2f1d19295334651da53dd3f67e6dd2aac84a33cd0123389608ed0d52ef95a8d9"
+        "sha256": "5650bbf327c7cfa5e5f40a5bdf0dd334c64be9b836a37001d896b83d64c568a7"
       },
       "vendor.img": {
-        "size": 779382784,
-        "sha256": "22d1301577a1bda54d58ed87037c48d58ca1eefdd28f36df297b4e71c871c1b1"
+        "size": 772419584,
+        "sha256": "b4a111116d2e7a5194b3cf8f659868dad2c29d2d7226fdc3b82d8a56d34ff6c3"
       },
       "vendor_boot.img": {
         "size": 100663296,
-        "sha256": "ac2ed7a5f1af28ac9594e0bd5696c61ca4c60d380113b53b0b950a1366725895"
+        "sha256": "a18f0771d951b7eac81bebc47b5ac78d8d26d2d27f75659b929e15711de5c37a"
       },
       "vendor_dlkm.img": {
-        "size": 35987456,
-        "sha256": "b87efa36e6f5ca44743f9a24fdd71a810604083f2fb3e033cae643d0065eecfb"
+        "size": 36306944,
+        "sha256": "fe368b7c623e19dc14ee00162cea08c0421000a7c7f9c675a488a6c31eacda41"
       },
       "xbl.img": {
         "size": 1163264,
-        "sha256": "652b271fafdf6aaf655cf9ff79055c7f19abd36016964b07918f4d2cc3b51250"
+        "sha256": "32a337c9b547a4270c4e967138f5d19415f979ec04298e7a60fa3e41da1537a9"
       },
       "xbl_config.img": {
         "size": 303104,
-        "sha256": "36d3cff3671a5c45ee8be0c0003235a24e71ea2a4aa37a1d1ad21f9ae4b54320"
+        "sha256": "a374486d2ac2cf50275506cb124b6ff39b50f84ff682dc1749f2a60a7fbd9560"
       },
       "xbl_ramdump.img": {
         "size": 909312,
-        "sha256": "f97c87c42449ec5838cf222b69cd6c0f6832c9549b79030ee1020579ac20fb22"
+        "sha256": "be08fe2c790910d2d5bee8d6b70f8f0b964764abcfd758ce539b7ac06aa735af"
       }
     },
     "parts": {
-      "global-308-raw.tar.zst.part000": {
+      "global-4.0.1.0-raw.tar.zst.part000": {
         "size": 1992294400,
-        "sha256": "59cd5410768f175d1514da7000c2f1c796a7f9cbaabca17c0be21c27647ee856"
+        "sha256": "057bd9eced57773d6d9241812a4e64111afcc0c664d16dfb759ebda30f5e892b"
       },
-      "global-308-raw.tar.zst.part001": {
+      "global-4.0.1.0-raw.tar.zst.part001": {
         "size": 1992294400,
-        "sha256": "dfd5129d608aa42e4da9cb04b338be655a8c828b9cc16eac007bd49b61d2ddec"
+        "sha256": "f0e1ed142ed42d9ff7f702af8e192285eb741acec5b9726b69dc6d6e77647ca6"
       },
-      "global-308-raw.tar.zst.part002": {
+      "global-4.0.1.0-raw.tar.zst.part002": {
         "size": 1992294400,
-        "sha256": "bfd86f93f7e0f2045da3fbb89492068a990c32e8333413267d116eab86160cc6"
+        "sha256": "dcb21fa1bc20a9e05d941d4370976caee999b1bb6558f41ba57f87c91c7b7fc4"
       },
-      "global-308-raw.tar.zst.part003": {
-        "size": 1275874291,
-        "sha256": "5cee6396d81fd774c8316f2c72bb51cbbbdf2b75bf72a051c4d2782215190860"
+      "global-4.0.1.0-raw.tar.zst.part003": {
+        "size": 1763827968,
+        "sha256": "58d0f725f4d1c0088c5356b13eeff26f1633254d69c0f93897be44136509289a"
       }
     }
   },
-  "china-318": {
-    "release": "OS3.0.318.0.WPRCNXM",
-    "incremental": "16OS3.1.260921.212522566.QCPECN.S",
-    "ota": "flourite-ota_full-OS3.0.318.0.WPRCNXM-user-16.0-baed5e3613(1).zip",
-    "ota_sha256": "b06387e4383c36588459245e319a04f8dd6221e6fcaa0612d3ccbb566aa075b3",
+  "china-4.0.1.0": {
+    "release": "OS4.0.1.0.XPRCNXM",
+    "incremental": "17OS4.0.261116.221008119.QCPECN.S",
+    "ota": "flourite-ota_full-OS4.0.1.0.XPRCNXM-user-17.0-c6fa02ae66.zip",
+    "ota_sha256": "4e287562d5342d8359da8f3fdee3cf22696a9b8c996ba2c223db9c659bea1b3b",
     "partitions": {
       "abl.img": {
         "size": 307200,
-        "sha256": "6e1ebf6aeefc877d1e10c3c22ae231d50984121f376b843a0587a89238593532"
+        "sha256": "88e4fa97219728c9f3a0cbf4717fa36652b9858a202bb0f8759659108148d49c"
       },
       "aop.img": {
         "size": 315392,
-        "sha256": "0d18dae9b927a1ab10164926494b77903c16186b25fa22d12b1b9ec9f2f9f348"
+        "sha256": "9b3cac9568133d0f515f09d971bd3913ac048a9958ee4d31311defd8ab45c261"
       },
       "aop_config.img": {
         "size": 20480,
-        "sha256": "bb36ef7939266ade67d45f8a1621f7e0fa61c1ef6b1eab76b660db7fa4d87516"
+        "sha256": "6eb300b7892059b307f0ad84c7c3ee19ea6d762de5dfcb4c342901304e9e0743"
       },
       "bluetooth.img": {
         "size": 749568,
-        "sha256": "921eda056e3b49ab90b588d21bae1e351aa57987332b3354357891434ae7642b"
+        "sha256": "156794d8028c076ef62bdcac7ce684317e2e3569ffc24dc5ad73ef674355acb0"
       },
       "boot.img": {
         "size": 100663296,
-        "sha256": "7984144cd6da78aa6e7c9d50249bc0bb5891da1331cdfd967141d79d1073cf6f"
+        "sha256": "00890095de6c11bfd0b4eed347fd1c9afa0f5c41bc08badf4623442f2bd34a77"
       },
       "countrycode.img": {
         "size": 1048576,
-        "sha256": "5f6c17317f8ac065bc11c22b7bac79e15daf7d8ad156b3b9389f0711096dcf68"
+        "sha256": "c05685cd8a2f58fde07a5d733769b78334a9875f75e1348eccea67f9a234f3b0"
       },
       "cpucp.img": {
         "size": 204800,
-        "sha256": "51f38e9c758b928e05c31d497ecb3b1981771db197530cf98991c21eb68e814d"
+        "sha256": "a08af13040aa191bca470df5ea5e7f3fdfffb5769b723151227bdd354199ad43"
       },
       "cpucp_dtb.img": {
         "size": 12288,
-        "sha256": "3c4ce5cd55b7b6728c66375a31c23cb3511e249a4c959caf4cff397ffb186f8a"
+        "sha256": "05b003e135f12f095534675a5c19585ef587391d44e8de223c38bd5c64442d71"
       },
       "devcfg.img": {
         "size": 49152,
-        "sha256": "396b657dd5da365a88395aa542891ff25cb9472df8c7e9b7fe047e46f593a5ce"
+        "sha256": "b54cad0c4fb090b3a52d9df459f41492546af330074443a31b540161a7cfe227"
       },
       "dsp.img": {
         "size": 67108864,
-        "sha256": "7b61e391d347a3f830b7915e09ac04119de20979001140e8620e47b4bd58e7bf"
+        "sha256": "7a0a9dd611bc2bc7e0fd3c98a93f5fc29b005e34b26ef7c58a55f008af8a84ee"
       },
       "dtbo.img": {
         "size": 20971520,
-        "sha256": "a18e12bec85152c131599c82f06394e6d0fbaacc0bb5744c6af5b497a4fb601b"
+        "sha256": "395061cc894c6ece0f3449ea98de62c97e87af6dd08c2bf345f18bc6d8efdf61"
       },
       "featenabler.img": {
         "size": 106496,
-        "sha256": "8cb683c7b354e916771025e1641675751e7f4f08ac468f2736506a79d5c3d266"
+        "sha256": "24ab586a181f1e9667df4f3c4cb871863d76a0e21cc8077d4b5e01bb30fb2ef3"
       },
       "hyp.img": {
         "size": 1486848,
-        "sha256": "9be0f86241da2e3692d490f108f5fcee57dfd5b475e373b137edad474894346d"
+        "sha256": "1e041e25b5b756f39a63a003a4080041296203557b387957ab6e745cd59408c1"
       },
       "imagefv.img": {
         "size": 6299648,
-        "sha256": "13fcaddce9a94d5d991307111e0fb586e3940d6cbedcce2cecd0d05b3d86e584"
+        "sha256": "dd510a476ec08ed2fe4b853caccf63846a23f04f2afc4754e39e5ad964e90c75"
       },
       "init_boot.img": {
         "size": 8388608,
-        "sha256": "c5557ab286d0866d427189540719cd3d7deae67552c646a9b45c18f5c7ce6eac"
+        "sha256": "21dd8073f42d13862ba4ecc4d929a86cd52a83c6a5e8761704e6cec28acfe3cd"
       },
       "keymaster.img": {
-        "size": 442368,
-        "sha256": "9265ab8c7885959ba3da49f390bc6397dc06379abc5b615167b317ff00fa570b"
+        "size": 446464,
+        "sha256": "f0245e97a4b5cf6606a652824769f0645125127170d8486c902edd61e5a402f5"
       },
       "mi_ext.img": {
-        "size": 57688064,
-        "sha256": "fb6106755f30b1d84c2fd521aab2744ed022fa26d508a8009ecfb4a044c7e671"
+        "size": 122368000,
+        "sha256": "8a76bdf5a20084d598617e4ccaeb9a1c5a453de6d0ec2488a2f01b98a3eb9176"
+      },
+      "mi_product.img": {
+        "size": 348160,
+        "sha256": "b89174050ab8a2b840dcf2fa966c0da88fe4f8f70e20268d1177f489dcd33559"
       },
       "modem.img": {
-        "size": 236826624,
-        "sha256": "8d69189c6f17bdd623431d3b228105b0534be894b5dba29404d563becbb61046"
+        "size": 238923776,
+        "sha256": "0df2bf50a8d274ef5cd5550c9561fd9de5818afdc4bcbf127782cdd7de544a98"
       },
       "odm.img": {
-        "size": 1809563648,
-        "sha256": "6a48b6f9d89b55a9817ab2496bf77c69bf53833a945e4ff05f250d2650483265"
+        "size": 1809231872,
+        "sha256": "bfa1404adc6a45aa683ef54e59158d6cb718eb4f02c0f6a447707c8877555bb8"
       },
       "product.img": {
-        "size": 4685242368,
-        "sha256": "603aaa9426e285405cf71d07569403cfe8455c7c5aa6fd23c4ba5c9e49a3f502"
+        "size": 4959801344,
+        "sha256": "5151e1d07df0129ac6d79909f073e979a23682e84b0bddfd26fdf189a130405d"
       },
       "qupfw.img": {
         "size": 61440,
-        "sha256": "c88f2bf3222e78ecfe9b5f8004baea7ca2d6549b46cd2fba2dd1e02b2433a276"
+        "sha256": "6d935620dca999fa2ae1046bd85dcf1232153fc03cba45c291b00123b04eb28e"
       },
       "recovery.img": {
         "size": 104857600,
-        "sha256": "2d048d8674a9b4d3dda90df9dd9e15082bfd357cab7e3ff9b220353d9bc9b140"
+        "sha256": "164b3ca9f591198582ea565f20f045f128c643adf80ca1e013384eb33b821193"
       },
       "shrm.img": {
         "size": 53248,
-        "sha256": "6766f4d3c541c934f28dd844bb007bbda36645da01fea2e1eeac668104864400"
+        "sha256": "c9dd0324732176d0cd2872cafdb47bf4c4608781138412c2890e2f2035834192"
       },
       "system.img": {
-        "size": 912171008,
-        "sha256": "82740edf365e1fde7bc5b376bd051c29d7acbe905ed139e7cf43abc09c7bd0d8"
+        "size": 977899520,
+        "sha256": "57f2d5afb3026d4c6d10739c0a14222d12b7a32c5df1841b491309cbaec35dbb"
       },
       "system_dlkm.img": {
-        "size": 14934016,
-        "sha256": "47e7209f4a0f761c86fdc72159aec1468755ea919641b63e066b3c6cbdb0d5dc"
+        "size": 14958592,
+        "sha256": "4abc95708c9019d56640e02e2ea17ca84d9c2e63fb77947cc5c2c742a5dcf2f5"
       },
       "system_ext.img": {
-        "size": 705273856,
-        "sha256": "0a418116657b9d1d6c05a9dc8ccfeac25dddbcce8efc66da4f3e6df391772e95"
+        "size": 816132096,
+        "sha256": "59336fb457e6680f3f27409ffc1179a799a4efa87824b941fafc2e47f285c9f0"
       },
       "tz.img": {
-        "size": 3985408,
-        "sha256": "4a53547b22934149b3d9b923a71e6f8fba932b76945475cbb11da6b94d6a1e2c"
+        "size": 3989504,
+        "sha256": "3277ff24c4f034cbb1cc4aa1957e185df3ab1360199a9839e8c611163eeb064e"
       },
       "uefi.img": {
         "size": 2904064,
-        "sha256": "20c45b1947e1029d8acf981fc16ae7676fb79fd5ed5fb51a947e50221f05a010"
+        "sha256": "f5b5605f7b3e816a888fd0757a525aa8fd1722b8c11af9fc02c7fea765ae170b"
       },
       "uefisecapp.img": {
         "size": 200704,
-        "sha256": "9448903ea0f890d0fe7e991d6420c8bbd189eeb0d1680385e145bffef88a0e1e"
+        "sha256": "4f062d4fdeee4c8515bb981ec81ef4ed710ac3f944de0fb6d64d9e0fe603dde8"
       },
       "vbmeta.img": {
         "size": 12288,
-        "sha256": "87d290bb5bc27e361e9f07278cedc153a1aaaa4c5ce4b0581217e03128920c7e"
+        "sha256": "29509bafd65f157913779f39aaece52da7e4f3497ecddccdd07a2265dc04e124"
       },
       "vbmeta_system.img": {
         "size": 4096,
-        "sha256": "baad6dc6eda39cfcb9edfbe43b8a38f4be45af9512529bdd0e6edd6dbd002a36"
+        "sha256": "6529e43bdad95042743b659d1cc1f129a37c2df603b3d4cb982deeb909260055"
       },
       "vendor.img": {
-        "size": 809205760,
-        "sha256": "e543957ebee449df2f6fabb4afffcc75e4f7c0e0a2575dcac15c595df1545024"
+        "size": 819118080,
+        "sha256": "228f5aa7c78d2be0f6865722afc880c5debf53b1ebcdfb2fec50059f5da2c282"
       },
       "vendor_boot.img": {
         "size": 100663296,
-        "sha256": "161cb021b416c1be582ea52dd702cbab635bde35f5b927addb2c7de2ef6e928e"
+        "sha256": "2178adbca4682f9cabd7848c01d9ddf9895f005fc18880f77020f5527d30fe49"
       },
       "vendor_dlkm.img": {
-        "size": 29577216,
-        "sha256": "bf231b1a2dc32e19ae5312d53db77d15b4911154e2d309c990bf15e09d08842e"
+        "size": 36339712,
+        "sha256": "dd13c7b6e987546a00791d5acb215ac8132f41156dbec672c38007fdd226b453"
       },
       "xbl.img": {
         "size": 1163264,
-        "sha256": "ef6b7c7605e15ff030d2f5bcc5744ca1b6c56debdf8ffe120c3eba04b4db72d0"
+        "sha256": "cd69bf65013a5d0d5b5760e89912b2fcf7c926c9fdc5b761ad5862d1a5aafa7f"
       },
       "xbl_config.img": {
         "size": 303104,
-        "sha256": "c88071a63187bf9fe238831264998d070ae1d0ef7e15753aca7c277a301c9b41"
+        "sha256": "988fbac027c714bc4c5afef5573110e8ec76893e1dbc56d1fe8602b456870a66"
       },
       "xbl_ramdump.img": {
         "size": 909312,
-        "sha256": "b4edf2dbbaee5695c26c520e8eee4126fca97091f6621bfbc33f1e30ea0632aa"
+        "sha256": "0599592db6fd8aecf6f83e3af3e71583b4ed55283b141f39e16aa1b176349d9a"
       }
     },
     "parts": {
-      "china-318-raw.tar.zst.part000": {
+      "china-4.0.1.0-raw.tar.zst.part000": {
         "size": 1992294400,
-        "sha256": "368e7c5f4857665464eff2406a5d9d6f3cc2dcedb0d75d19b8e689d6717ac789"
+        "sha256": "f5c01f14b0633561fb3af8dbd52293c149b4a5dabb02f21b48ca6d5f0b6f5aea"
       },
-      "china-318-raw.tar.zst.part001": {
+      "china-4.0.1.0-raw.tar.zst.part001": {
         "size": 1992294400,
-        "sha256": "da53cf662ac09608879a1899a884967d3217e656cbbe54ac8239e7224c65467e"
+        "sha256": "56f11c9f5ac636fa7f7429e2f159fcc2a18693448302a5bd87b2b5b5d596bd8d"
       },
-      "china-318-raw.tar.zst.part002": {
+      "china-4.0.1.0-raw.tar.zst.part002": {
         "size": 1992294400,
-        "sha256": "6693f93fb0ffaa84c6a158ac51248391c07cdd655b7cc9f0cf5057811d6f0d2c"
+        "sha256": "23eab6600f013d94b843682ec5053a3a3fb58b75c91948a0befed8566e5458dd"
       },
-      "china-318-raw.tar.zst.part003": {
-        "size": 1746899576,
-        "sha256": "ac08883cbce6c5ea3019f7cc8300ee41e7dadf6fa2c98be34e0242a4fd4f417e"
+      "china-4.0.1.0-raw.tar.zst.part003": {
+        "size": 1992294400,
+        "sha256": "6d211aa25e6ca2984e70ae581882315177378374c0d4b7aa5f6aa88975988b00"
+      },
+      "china-4.0.1.0-raw.tar.zst.part004": {
+        "size": 194373601,
+        "sha256": "c9a90912f949234e13ffab8a7f1370466999f208668a20ffc15a81f8235653f9"
       }
     }
   }

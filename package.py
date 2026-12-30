@@ -11,6 +11,8 @@ import zipfile
 
 PART_BYTES = 1900 * 1024 * 1024
 INCREMENTALS = {
+    'OS4.0.1.0.XPRMIXM': '17OS4.0.261214.205029946.QCPEGL.S',
+    'OS4.0.1.0.XPRCNXM': '17OS4.0.261116.221008119.QCPECN.S',
     'OS3.0.306.0.WPRMIXM': '16OS3.1.260912.004820804.QCPEGL.S',
     'OS3.0.308.0.WPRMIXM': '16OS3.1.261104.202358951.QCPEGL.S',
     'OS3.0.318.0.WPRCNXM': '16OS3.1.260921.212522566.QCPECN.S',
@@ -26,7 +28,7 @@ def validate_metadata(properties, expected):
     if (properties.get('post-build-incremental') != INCREMENTALS[expected]
             or properties.get('pre-device') != 'flourite'
             or properties.get('ota-type') != 'AB'
-            or properties.get('post-sdk-level') != '36'
+            or properties.get('post-sdk-level') != ('37' if expected.startswith('OS4.') else '36')
             or 'pre-build' in properties or 'pre-build-incremental' in properties):
         raise ValueError(f'Expected pinned full flourite OTA: {expected}')
 
@@ -95,8 +97,8 @@ def package(ota, label, expected, extractor, output):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--global-ota', required=True, type=Path)
-    parser.add_argument('--global-release', default='OS3.0.308.0.WPRMIXM',
-                        choices=('OS3.0.306.0.WPRMIXM', 'OS3.0.308.0.WPRMIXM'))
+    parser.add_argument('--global-release', default='OS4.0.1.0.XPRMIXM',
+                        choices=[k for k in INCREMENTALS if k.endswith('MIXM')])
     parser.add_argument('--china-ota', required=True, type=Path)
     parser.add_argument('--extractor', required=True, type=Path)
     parser.add_argument('--output', required=True, type=Path)
@@ -104,9 +106,14 @@ def main():
     output = args.output.resolve()
     output.mkdir(parents=True, exist_ok=False)
     sources = {}
-    global_label = 'global-' + args.global_release.split('.')[2]
+    if args.global_release == 'OS4.0.1.0.XPRMIXM':
+        global_label, china_label = 'global-4.0.1.0', 'china-4.0.1.0'
+        china_release = 'OS4.0.1.0.XPRCNXM'
+    else:
+        global_label = 'global-' + args.global_release.split('.')[2]
+        china_label, china_release = 'china-318', 'OS3.0.318.0.WPRCNXM'
     for label, ota, release in [(global_label, args.global_ota, args.global_release),
-                                 ('china-318', args.china_ota, 'OS3.0.318.0.WPRCNXM')]:
+                                 (china_label, args.china_ota, china_release)]:
         sources[label] = package(ota.resolve(), label, release, args.extractor.resolve(), output)
         (output / 'sources.json').write_text(json.dumps(sources, indent=2) + '\n')
     sums = [f'{part["sha256"]}  {name}' for source in sources.values() for name, part in source['parts'].items()]
